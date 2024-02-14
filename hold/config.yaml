@@ -1,0 +1,4 @@
+# Giữ tiền (hold) khi thanh toán chờ xác nhận
+hold:
+  ttl_minutes: 10
+  max_holds_per_wallet: 5
