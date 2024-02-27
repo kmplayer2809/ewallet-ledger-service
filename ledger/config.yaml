@@ -1,0 +1,7 @@
+# Sổ cái ví: tham số ghi sổ và settle
+ledger:
+  # cùng idempotency key trong cửa sổ này thì trả lại bút toán cũ, không ghi thêm
+  idempotency_window_seconds: 60
+  # bút toán ở trạng thái pending bao lâu rồi mới settled (settled thì không đảo được nữa)
+  settle_after_minutes: 30
+  posting_batch_size: 200
