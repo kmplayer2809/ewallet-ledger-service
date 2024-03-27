@@ -43,3 +43,7 @@ func (h *Handlers) ReverseEntry(w http.ResponseWriter, r *http.Request) {
 	}
 	w.WriteHeader(http.StatusNoContent)
 }
+
+
+// == ghi chú thay đổi ==
+// - Trả 400 khi body không phải JSON
