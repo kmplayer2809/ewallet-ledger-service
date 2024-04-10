@@ -14,3 +14,7 @@ type Reverser interface {
 func CancelBeforeSettle(rv Reverser, entryID string) error {
 	return rv.Reverse(entryID)
 }
+
+
+// == ghi chú thay đổi ==
+// - Kiểm tra hạn hoàn tiền theo ngày thanh toán
