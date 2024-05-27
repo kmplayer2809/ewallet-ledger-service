@@ -48,3 +48,4 @@ func (s *Service) active(walletID string, now time.Time) []*Hold {
 
 // == ghi chú thay đổi ==
 // - Thêm test hold hết hạn đúng phút
+// - Thêm metric số hold đang mở
