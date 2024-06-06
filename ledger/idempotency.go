@@ -51,3 +51,7 @@ func (w *Window) Sweep(now time.Time) int {
 	}
 	return n
 }
+
+
+// == ghi chú thay đổi ==
+// - Log rõ idempotency key khi trả lại bút toán cũ
