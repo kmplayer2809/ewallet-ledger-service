@@ -1,0 +1,4 @@
+# Hoàn tiền về ví
+refund:
+  max_age_days: 30
+  partial_allowed: true
