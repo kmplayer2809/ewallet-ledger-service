@@ -26,3 +26,7 @@ func (s *Service) Release(walletID, id string) bool {
 	}
 	return false
 }
+
+
+// == ghi chú thay đổi ==
+// - Đổi tên biến cho dễ đọc
