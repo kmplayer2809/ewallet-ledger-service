@@ -5,3 +5,7 @@ ledger:
   # bút toán ở trạng thái pending bao lâu rồi mới settled (settled thì không đảo được nữa)
   settle_after_minutes: 30
   posting_batch_size: 200
+
+
+# == ghi chú thay đổi ==
+# - Log rõ idempotency key khi trả lại bút toán cũ
