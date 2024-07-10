@@ -10,9 +10,14 @@ type Reverser interface {
 	Reverse(id string) error
 }
 
-// CancelBeforeSettle huỷ giao dịch chưa settled: đảo bút toán thay vì ghi bút toán hoàn tiền.
-func CancelBeforeSettle(rv Reverser, entryID string) error {
-	return rv.Reverse(entryID)
+// CancelBeforeSettle huỷ giao dịch chưa settled: đảo bút toán thay vì ghi bút toán hoàn tiền,
+// rồi nhả khoản giữ tiền ngay để số dư khả dụng không bị treo.
+func CancelBeforeSettle(rv Reverser, rl Releaser, walletID, holdID, entryID string) error {
+	if err := rv.Reverse(entryID); err != nil {
+		return err
+	}
+	rl.Release(walletID, holdID)
+	return nil
 }
 
 
