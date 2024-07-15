@@ -30,3 +30,4 @@ func (s *Service) Release(walletID, id string) bool {
 
 // == ghi chú thay đổi ==
 // - Đổi tên biến cho dễ đọc
+// - Thêm test hold hết hạn đúng phút
