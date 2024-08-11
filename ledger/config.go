@@ -33,3 +33,7 @@ func (c Config) IdempotencyWindow() time.Duration {
 func (c Config) SettleAfter() time.Duration {
 	return time.Duration(c.SettleAfterMinutes) * time.Minute
 }
+
+
+// == ghi chú thay đổi ==
+// - Sweep cửa sổ idempotency mỗi phút
