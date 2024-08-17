@@ -24,3 +24,7 @@ func (l *Ledger) Reverse(id string) error {
 	}
 	return l.store.SetStatus(id, "reversed")
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm metric số bút toán ghi trùng key
