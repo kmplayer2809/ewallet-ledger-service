@@ -26,3 +26,7 @@ func Refund(p Poster, r Request, maxAge time.Duration, now time.Time) (string, e
 	}
 	return p.Post(r.WalletID, r.Amount, "refund:"+r.EntryID)
 }
+
+
+// == ghi chú thay đổi ==
+// - Kiểm tra hạn hoàn tiền theo ngày thanh toán
