@@ -28,3 +28,4 @@ func (l *Ledger) Reverse(id string) error {
 
 // == ghi chú thay đổi ==
 // - Thêm metric số bút toán ghi trùng key
+// - Thêm chỉ số thời gian settle mỗi batch
