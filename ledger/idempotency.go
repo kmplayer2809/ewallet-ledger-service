@@ -56,3 +56,4 @@ func (w *Window) Sweep(now time.Time) int {
 // == ghi chú thay đổi ==
 // - Log rõ idempotency key khi trả lại bút toán cũ
 // - Log rõ idempotency key khi trả lại bút toán cũ
+// - Sửa typo trong thông báo lỗi bút toán
