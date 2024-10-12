@@ -30,3 +30,4 @@ func (l *Ledger) Reverse(id string) error {
 // - Thêm metric số bút toán ghi trùng key
 // - Thêm chỉ số thời gian settle mỗi batch
 // - Sửa typo trong thông báo lỗi bút toán
+// - Chuẩn hoá lỗi khi Store trả lỗi
