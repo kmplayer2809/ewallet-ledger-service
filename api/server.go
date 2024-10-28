@@ -13,3 +13,7 @@ func Run(addr string, h *Handlers) error {
 	log.Printf("ledger-service lắng nghe ở %s", addr)
 	return http.ListenAndServe(addr, mux)
 }
+
+
+// == ghi chú thay đổi ==
+// - Giới hạn kích thước body request
