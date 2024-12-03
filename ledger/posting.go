@@ -62,3 +62,7 @@ func (l *Ledger) Post(walletID string, amount int64, key string) (Entry, error) 
 func newID() string {
 	return fmt.Sprintf("le_%d", time.Now().UnixNano())
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm chỉ số thời gian settle mỗi batch
