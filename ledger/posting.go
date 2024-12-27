@@ -66,3 +66,4 @@ func newID() string {
 
 // == ghi chú thay đổi ==
 // - Thêm chỉ số thời gian settle mỗi batch
+// - Sửa typo trong thông báo lỗi bút toán
