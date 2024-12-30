@@ -50,3 +50,4 @@ func (h *Handlers) ReverseEntry(w http.ResponseWriter, r *http.Request) {
 // - Sửa mã lỗi khi đảo bút toán đã settled
 // - Log request id cho mỗi request
 // - Sửa mã lỗi khi đảo bút toán đã settled
+// - Thêm endpoint healthz
