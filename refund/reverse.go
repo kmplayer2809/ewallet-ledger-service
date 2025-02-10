@@ -24,3 +24,4 @@ func CancelBeforeSettle(rv Reverser, rl Releaser, walletID, holdID, entryID stri
 // == ghi chú thay đổi ==
 // - Kiểm tra hạn hoàn tiền theo ngày thanh toán
 // - Thêm test hoàn tiền một phần
+// - Log mã giao dịch khi hoàn tiền thất bại
