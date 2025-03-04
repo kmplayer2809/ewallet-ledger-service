@@ -51,3 +51,4 @@ func (s *Service) active(walletID string, now time.Time) []*Hold {
 // - Thêm metric số hold đang mở
 // - Nhả hold quá hạn theo lô
 // - Thêm metric số hold đang mở
+// - Nhả hold quá hạn theo lô
