@@ -1,12 +1,14 @@
 package ledger
 
 import (
+	"log"
 	"sync"
 	"time"
 )
 
 // Window nhớ idempotency key trong một khoảng thời gian (idempotency_window_seconds).
-// Key đến sau cửa sổ bị coi là request mới.
+// Key đến sau cửa sổ bị coi là request mới, nên bên gọi (partner-bank-adapter) phải retry xong trong cửa sổ:
+// max_attempts × timeout_seconds < idempotency_window_seconds (INC-2025-031).
 type Window struct {
 	mu   sync.Mutex
 	ttl  time.Duration
@@ -26,7 +28,11 @@ func (w *Window) Lookup(key string, now time.Time) (string, bool) {
 	w.mu.Lock()
 	defer w.mu.Unlock()
 	k, ok := w.keys[key]
-	if !ok || now.Sub(k.at) > w.ttl {
+	if !ok {
+		return "", false
+	}
+	if age := now.Sub(k.at); age > w.ttl {
+		log.Printf("idempotency: key %s quay lại sau %s, ngoài cửa sổ %s", key, age, w.ttl)
 		return "", false
 	}
 	return k.entryID, true
