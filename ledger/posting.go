@@ -68,3 +68,4 @@ func newID() string {
 // - Thêm chỉ số thời gian settle mỗi batch
 // - Sửa typo trong thông báo lỗi bút toán
 // - Giới hạn kích thước batch settle
+// - Thêm test cho bút toán số tiền bằng 0
