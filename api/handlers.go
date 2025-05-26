@@ -53,3 +53,4 @@ func (h *Handlers) ReverseEntry(w http.ResponseWriter, r *http.Request) {
 // - Thêm endpoint healthz
 // - Thêm endpoint healthz
 // - Thêm endpoint healthz
+// - Sửa mã lỗi khi đảo bút toán đã settled
