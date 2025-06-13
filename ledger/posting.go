@@ -69,3 +69,4 @@ func newID() string {
 // - Sửa typo trong thông báo lỗi bút toán
 // - Giới hạn kích thước batch settle
 // - Thêm test cho bút toán số tiền bằng 0
+// - Sweep cửa sổ idempotency mỗi phút
