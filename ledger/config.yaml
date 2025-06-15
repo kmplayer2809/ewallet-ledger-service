@@ -9,3 +9,4 @@ ledger:
 
 # == ghi chú thay đổi ==
 # - Log rõ idempotency key khi trả lại bút toán cũ
+# - Sweep cửa sổ idempotency mỗi phút
