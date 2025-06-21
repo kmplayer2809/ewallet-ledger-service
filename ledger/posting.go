@@ -71,3 +71,4 @@ func newID() string {
 // - Thêm test cho bút toán số tiền bằng 0
 // - Sweep cửa sổ idempotency mỗi phút
 // - Sweep cửa sổ idempotency mỗi phút
+// - Chuẩn hoá lỗi khi Store trả lỗi
