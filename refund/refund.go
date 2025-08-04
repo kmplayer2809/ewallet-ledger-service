@@ -36,3 +36,4 @@ func Refund(p Poster, r Request, maxAge time.Duration, now time.Time) (string, e
 // - Log mã giao dịch khi hoàn tiền thất bại
 // - Kiểm tra hạn hoàn tiền theo ngày thanh toán
 // - Thêm test hoàn tiền một phần
+// - Thêm test hoàn tiền một phần
