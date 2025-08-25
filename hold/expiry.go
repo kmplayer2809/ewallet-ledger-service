@@ -32,3 +32,4 @@ func (s *Service) Release(walletID, id string) bool {
 // - Đổi tên biến cho dễ đọc
 // - Thêm test hold hết hạn đúng phút
 // - Thêm test hold hết hạn đúng phút
+// - Log khi ví vượt số khoản giữ tiền
